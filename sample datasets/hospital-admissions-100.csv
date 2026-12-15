@@ -1,0 +1,101 @@
+admission_id,admit_date,discharge_date,length_of_stay,department,admission_type,diagnosis,age,insurance,total_charges,discharge_status,readmitted_30d
+ADM-000001,2025-01-02,2025-01-06,4,Obstetrics,Emergency,Vaginal delivery,40,Private,14668.25,Home,true
+ADM-000002,2025-01-05,2025-01-07,2,General Surgery,Emergency,Appendicitis,73,Medicare,17843.97,Home with care,false
+ADM-000003,2025-01-08,2025-01-12,4,Oncology,Elective,Chemotherapy complications,60,Medicaid,26498.09,Home,false
+ADM-000004,2025-01-11,2025-01-15,4,Orthopedics,Urgent,Hip fracture,60,Private,20992.47,Home,false
+ADM-000005,2025-01-14,2025-01-15,1,Pediatrics,Emergency,Bronchiolitis,4,Private,6668.95,Home,false
+ADM-000006,2025-01-17,2025-01-22,5,Oncology,Elective,Neutropenic fever,75,Medicare,29153.73,Home,false
+ADM-000007,2025-01-21,2025-01-26,5,Neurology,Elective,Seizure,79,Medicare,23290.00,Home,false
+ADM-000008,2025-01-23,2025-01-27,4,Pediatrics,Emergency,Gastroenteritis,8,Private,12863.93,Home,true
+ADM-000009,2025-01-27,2025-01-31,4,General Medicine,Emergency,Diabetes complications,51,Private,14564.36,Home,false
+ADM-000010,2025-01-30,2025-02-08,9,General Medicine,Emergency,Pneumonia,77,Medicare,23340.06,Home,true
+ADM-000011,2025-02-02,2025-02-04,2,Orthopedics,Emergency,Hip fracture,52,Private,16881.38,Home,false
+ADM-000012,2025-02-05,2025-02-06,1,Pediatrics,Emergency,Gastroenteritis,2,Medicaid,7334.26,Home,false
+ADM-000013,2025-02-08,2025-02-12,4,General Medicine,Emergency,Pneumonia,78,Medicare,13281.92,Home,false
+ADM-000014,2025-02-12,2025-02-14,2,Cardiology,Emergency,Chest pain,80,Medicare,16094.69,Home,false
+ADM-000015,2025-02-15,2025-02-23,8,General Medicine,Emergency,Pneumonia,62,Medicare,21360.22,Home,false
+ADM-000016,2025-02-18,2025-02-20,2,General Surgery,Urgent,Gallbladder removal,88,Medicare,18223.91,Home,false
+ADM-000017,2025-02-21,2025-02-24,3,General Medicine,Emergency,Urinary tract infection,65,Private,10986.70,Home,false
+ADM-000018,2025-02-25,2025-03-05,8,Pulmonology,Elective,Asthma attack,77,Medicare,25253.02,Home,false
+ADM-000019,2025-02-28,2025-03-05,5,General Medicine,Emergency,Pneumonia,52,Private,15751.02,Home,false
+ADM-000020,2025-03-03,2025-03-05,2,Pulmonology,Emergency,Pulmonary embolism,63,Self-pay,12874.78,Transferred,false
+ADM-000021,2025-03-07,2025-03-08,1,Pediatrics,Emergency,Gastroenteritis,1,Private,7318.37,Home,false
+ADM-000022,2025-03-10,2025-03-13,3,Neurology,Emergency,Stroke,78,Medicare,18309.92,Home with care,true
+ADM-000023,2025-03-14,2025-03-15,1,Cardiology,Urgent,Heart failure,68,Private,13111.74,Transferred,false
+ADM-000024,2025-03-18,2025-03-19,1,Obstetrics,Urgent,Cesarean delivery,24,Private,9468.38,Transferred,false
+ADM-000025,2025-03-21,2025-03-27,6,Orthopedics,Emergency,Hip replacement,60,Self-pay,26744.42,Home,false
+ADM-000026,2025-03-25,2025-03-31,6,General Medicine,Emergency,Diabetes complications,77,Medicare,18137.85,Home,false
+ADM-000027,2025-03-28,2025-03-30,2,Neurology,Emergency,Stroke,75,Medicare,14061.19,Home,false
+ADM-000028,2025-04-01,2025-04-10,9,Orthopedics,Elective,Knee replacement,75,Medicare,34914.18,Home with care,false
+ADM-000029,2025-04-04,2025-04-06,2,General Medicine,Emergency,Diabetes complications,61,Medicaid,9447.70,Home,false
+ADM-000030,2025-04-08,2025-04-15,7,General Medicine,Emergency,Urinary tract infection,57,Private,19334.22,Home,false
+ADM-000031,2025-04-12,2025-04-20,8,General Medicine,Emergency,Urinary tract infection,24,Medicare,21159.47,Home,false
+ADM-000032,2025-04-16,2025-04-25,9,General Medicine,Emergency,Pneumonia,96,Medicare,23253.06,Transferred,false
+ADM-000033,2025-04-20,2025-04-22,2,Cardiology,Urgent,Heart failure,69,Medicare,14934.15,Home,false
+ADM-000034,2025-04-23,2025-04-28,5,General Medicine,Emergency,Urinary tract infection,58,Private,14955.54,Home,false
+ADM-000035,2025-04-27,2025-04-30,3,Orthopedics,Elective,Knee replacement,72,Medicare,18995.94,Rehab facility,false
+ADM-000036,2025-05-01,2025-05-06,5,Cardiology,Emergency,Atrial fibrillation,82,Medicare,24042.95,Home with care,true
+ADM-000037,2025-05-05,2025-05-10,5,Orthopedics,Emergency,Knee replacement,73,Medicare,23101.78,Rehab facility,false
+ADM-000038,2025-05-09,2025-05-10,1,General Surgery,Urgent,Hernia repair,56,Private,13260.77,Home,false
+ADM-000039,2025-05-13,2025-05-18,5,General Medicine,Emergency,Diabetes complications,93,Medicare,15213.40,Home with care,false
+ADM-000040,2025-05-16,2025-05-22,6,General Medicine,Emergency,Pneumonia,47,Private,17662.11,Home,false
+ADM-000041,2025-05-20,2025-05-25,5,Orthopedics,Urgent,Hip fracture,82,Medicare,22893.55,Home with care,false
+ADM-000042,2025-05-24,2025-05-25,1,Orthopedics,Urgent,Knee replacement,33,Private,14720.82,Transferred,false
+ADM-000043,2025-05-28,2025-06-01,4,General Medicine,Emergency,Diabetes complications,64,Medicaid,14422.42,Home,false
+ADM-000044,2025-06-01,2025-06-10,9,Cardiology,Emergency,Chest pain,74,Medicare,32930.31,Home,false
+ADM-000045,2025-06-05,2025-06-08,3,Neurology,Emergency,Stroke,94,Medicare,16225.04,Home,false
+ADM-000046,2025-06-09,2025-06-11,2,General Medicine,Emergency,Sepsis,70,Medicare,9842.15,Home,false
+ADM-000047,2025-06-13,2025-06-15,2,Pulmonology,Emergency,Pulmonary embolism,77,Medicare,12550.66,Home with care,false
+ADM-000048,2025-06-17,2025-06-19,2,General Surgery,Emergency,Gallbladder removal,68,Medicare,18763.23,Home,false
+ADM-000049,2025-06-21,2025-06-23,2,Orthopedics,Urgent,Hip replacement,59,Private,16766.77,Home,false
+ADM-000050,2025-06-25,2025-06-27,2,Cardiology,Emergency,Chest pain,78,Medicare,16221.92,Home,false
+ADM-000051,2025-06-29,2025-07-01,2,Pulmonology,Urgent,COPD flare-up,58,Medicaid,14248.19,Home,false
+ADM-000052,2025-07-03,2025-07-09,6,Orthopedics,Emergency,Knee replacement,66,Medicare,29251.02,Home with care,false
+ADM-000053,2025-07-07,2025-07-09,2,Orthopedics,Elective,Hip replacement,85,Medicare,20334.79,Home,false
+ADM-000054,2025-07-11,2025-07-14,3,Obstetrics,Emergency,Vaginal delivery,39,Medicaid,12154.46,Home,false
+ADM-000055,2025-07-16,2025-07-18,2,General Surgery,Emergency,Gallbladder removal,80,Medicare,15969.52,Home,true
+ADM-000056,2025-07-20,2025-07-21,1,General Surgery,Emergency,Appendicitis,76,Medicare,16538.50,Home with care,false
+ADM-000057,2025-07-24,2025-07-29,5,Orthopedics,Elective,Hip replacement,69,Medicare,26089.68,Rehab facility,false
+ADM-000058,2025-07-28,2025-07-30,2,Orthopedics,Elective,Hip replacement,44,Self-pay,16654.55,Home,false
+ADM-000059,2025-08-01,2025-08-07,6,General Medicine,Emergency,Pneumonia,88,Medicare,17163.90,Home,false
+ADM-000060,2025-08-05,2025-08-07,2,Cardiology,Emergency,Heart failure,71,Private,15056.32,Home with care,false
+ADM-000061,2025-08-09,2025-08-14,5,General Medicine,Emergency,Dehydration,69,Medicare,16426.72,Home,false
+ADM-000062,2025-08-13,2025-08-17,4,Cardiology,Urgent,Heart failure,78,Private,19453.23,Home,false
+ADM-000063,2025-08-17,2025-08-20,3,Obstetrics,Emergency,Cesarean delivery,21,Private,11697.04,Home,false
+ADM-000064,2025-08-21,2025-08-27,6,Pulmonology,Emergency,Asthma attack,63,Private,22823.02,Home,false
+ADM-000065,2025-08-25,2025-08-31,6,Neurology,Emergency,Stroke,71,Medicare,25528.18,Home with care,false
+ADM-000066,2025-08-29,2025-08-31,2,Cardiology,Urgent,Atrial fibrillation,61,Medicaid,13891.45,Home,false
+ADM-000067,2025-09-02,2025-09-04,2,Orthopedics,Elective,Knee replacement,51,Medicaid,17695.25,Home,false
+ADM-000068,2025-09-06,2025-09-24,18,General Medicine,Urgent,Pneumonia,96,Medicare,40040.03,Home,false
+ADM-000069,2025-09-10,2025-09-12,2,Cardiology,Emergency,Chest pain,73,Medicare,15399.42,Home,false
+ADM-000070,2025-09-13,2025-09-18,5,Pulmonology,Emergency,Asthma attack,81,Medicare,19319.81,Home,false
+ADM-000071,2025-09-17,2025-09-19,2,Cardiology,Urgent,Chest pain,92,Private,15478.30,Home,false
+ADM-000072,2025-09-21,2025-09-23,2,General Surgery,Emergency,Bowel obstruction,84,Medicare,19143.17,Home with care,false
+ADM-000073,2025-09-25,2025-10-01,6,Oncology,Urgent,Neutropenic fever,65,Medicare,35249.09,Home,false
+ADM-000074,2025-09-29,2025-09-30,1,Pediatrics,Emergency,Asthma attack,3,Private,6483.92,Home,false
+ADM-000075,2025-10-03,2025-10-07,4,Pulmonology,Elective,COPD flare-up,36,Medicaid,17186.38,Home,false
+ADM-000076,2025-10-07,2025-10-09,2,Orthopedics,Emergency,Hip replacement,67,Medicare,18802.33,Home with care,false
+ADM-000077,2025-10-10,2025-10-14,4,Pediatrics,Emergency,Bronchiolitis,11,Medicaid,12007.96,Home,false
+ADM-000078,2025-10-14,2025-10-16,2,Orthopedics,Elective,Hip replacement,57,Self-pay,18514.37,Home,false
+ADM-000079,2025-10-17,2025-10-21,4,Oncology,Elective,Chemotherapy complications,73,Medicare,25784.93,Home,false
+ADM-000080,2025-10-21,2025-10-24,3,Oncology,Elective,Tumor removal,75,Medicare,23226.59,Home,false
+ADM-000081,2025-10-25,2025-10-27,2,Pediatrics,Emergency,Gastroenteritis,0,Medicaid,8570.55,Home,false
+ADM-000082,2025-10-29,2025-11-01,3,Pediatrics,Emergency,Fever,0,Private,11366.02,Home,false
+ADM-000083,2025-11-01,2025-11-05,4,Orthopedics,Elective,Hip replacement,72,Medicare,23680.88,Rehab facility,false
+ADM-000084,2025-11-05,2025-11-11,6,Pulmonology,Emergency,Asthma attack,80,Medicare,23173.90,Home with care,false
+ADM-000085,2025-11-09,2025-11-11,2,Neurology,Emergency,Migraine,50,Self-pay,15998.65,Home,true
+ADM-000086,2025-11-12,2025-11-15,3,Neurology,Emergency,Stroke,71,Medicare,18670.29,Rehab facility,false
+ADM-000087,2025-11-16,2025-11-18,2,Obstetrics,Emergency,Vaginal delivery,26,Private,11618.01,Home,false
+ADM-000088,2025-11-19,2025-11-23,4,General Medicine,Emergency,Pneumonia,40,Private,14588.60,Home,false
+ADM-000089,2025-11-23,2025-12-04,11,Cardiology,Emergency,Atrial fibrillation,83,Medicare,39865.98,Home,false
+ADM-000090,2025-11-27,2025-11-29,2,General Surgery,Elective,Hernia repair,70,Medicare,16557.27,Home,false
+ADM-000091,2025-11-30,2025-12-02,2,Obstetrics,Emergency,Pregnancy complications,33,Private,11060.19,Home,false
+ADM-000092,2025-12-03,2025-12-07,4,Cardiology,Elective,Chest pain,87,Medicare,20409.38,Home with care,false
+ADM-000093,2025-12-07,2025-12-13,6,Orthopedics,Emergency,Knee replacement,45,Medicaid,28705.65,Home,false
+ADM-000094,2025-12-10,2025-12-12,2,Cardiology,Urgent,Heart attack,81,Medicare,15676.56,Home with care,false
+ADM-000095,2025-12-13,2025-12-16,3,Oncology,Emergency,Neutropenic fever,75,Medicare,26539.32,Home with care,false
+ADM-000096,2025-12-17,2025-12-21,4,Cardiology,Urgent,Atrial fibrillation,87,Medicare,21409.03,Home,false
+ADM-000097,2025-12-20,2025-12-23,3,Pulmonology,Emergency,COPD flare-up,59,Private,15364.67,Home,false
+ADM-000098,2025-12-23,2026-01-07,15,General Medicine,Emergency,Pneumonia,93,Medicare,34099.23,Home,false
+ADM-000099,2025-12-26,2025-12-29,3,General Medicine,Emergency,Pneumonia,62,Medicaid,12105.55,Home,false
+ADM-000100,2025-12-30,2026-01-10,11,General Medicine,Emergency,Sepsis,79,Medicare,26770.21,Home with care,false

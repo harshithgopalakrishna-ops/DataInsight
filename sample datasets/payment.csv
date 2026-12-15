@@ -1,0 +1,14 @@
+
+transaction_id,payment_method,payment_status,amount,transaction_date,customer_id
+T001,UPI,Success,1200,2026-11-01,C101
+T002,Card,Success,2500,2026-11-02,C102
+T003,UPI,Failed,800,2026-11-03,C103
+T004,Cash,Success,650,2026-11-04,C104
+T005,Net Banking,Pending,1500,2026-11-05,C105
+T006,Card,Success,3200,2026-11-06,C106
+T007,UPI,Success,950,2026-11-07,C101
+T008,Cash,Failed,500,2026-11-08,C107
+T009,Net Banking,Success,1800,2026-11-09,C108
+T010,UPI,Pending,1100,2026-11-10,C109
+T011,Card,Success,2100,2026-11-11,C102
+T012,UPI,Success,750,2026-11-12,C110

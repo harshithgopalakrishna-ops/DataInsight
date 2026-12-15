@@ -1,0 +1,12 @@
+
+observation_id,weather_condition,temperature_c,humidity,wind_speed_kmh,rainfall_mm,observation_date
+W001,Sunny,32,45,12,0,2026-11-01
+W002,Cloudy,28,62,18,0,2026-11-02
+W003,Rainy,24,88,25,18,2026-11-03
+W004,Sunny,34,40,10,0,2026-11-04
+W005,Cloudy,29,65,16,2,2026-11-05
+W006,Rainy,23,91,30,25,2026-11-06
+W007,Sunny,33,42,11,0,2026-11-07
+W008,Windy,27,55,32,0,2026-11-08
+W009,Cloudy,26,70,20,5,2026-11-09
+W010,Rainy,22,93,28,32,2026-11-10

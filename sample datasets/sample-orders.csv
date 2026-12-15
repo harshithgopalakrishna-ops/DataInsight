@@ -1,0 +1,11 @@
+order_id,customer,city,amount,status,order_date
+1001,Rahul,Bangalore,1200,Delivered,2026-12-01
+1002,Priya,Mysore,850,Delivered,2026-12-02
+1003,Arun,Bangalore,1500,Pending,2026-12-03
+1004,Meera,Hubli,700,Cancelled,2026-12-04
+1005,Rahul,Bangalore,1200,Delivered,2026-12-01
+1006,Kiran,Mangalore,950,Delivered,2026-12-05
+1007,Ananya,Mysore,,Pending,2026-12-06
+1008,Vikram,Bangalore,2100,Delivered,2026-12-07
+1009,Sneha,Hubli,650,Cancelled,2026-12-08
+1010,Ajay,Mangalore,1100,Delivered,2026-12-09
